@@ -1,0 +1,1 @@
+{!! QrCode::size(200)->generate('Batch: ' . $batch->batch_number . ' | Verified by PalmTrace') !!}
