@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌴 PalmTrace - Platform Transparansi Ekspor Sawit Indonesia
 
 Platform digital untuk verifikasi, traceability, dan pelaporan keberlanjutan ekspor sawit Indonesia yang membantu petani dan eksportir memenuhi regulasi EUDR 2025.
@@ -202,3 +203,6 @@ This project is open-sourced software licensed under the [MIT license](https://o
 ---
 
 **PalmTrace** - Transparansi dan Kepatuhan Ekspor Sawit Indonesia 🌴
+=======
+# palmtrace
+>>>>>>> 8f3c3d860ebf35af711c44417ca8b6cb3b3c50b5
