@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+<img width="1020" height="520" alt="Screenshot (2377)" src="https://github.com/user-attachments/assets/1d2df655-4122-454c-a202-446785db7733" />
+
 # 🌴 PalmTrace - Platform Transparansi Ekspor Sawit Indonesia
 
 Platform digital untuk verifikasi, traceability, dan pelaporan keberlanjutan ekspor sawit Indonesia yang membantu petani dan eksportir memenuhi regulasi EUDR 2025.
